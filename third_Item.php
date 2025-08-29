@@ -14,7 +14,7 @@ class Student {
             $this->courses[] = $course;
             echo "You are now enrolled in course: $course.\n";
         } else {
-            echo "You’ve already enrolled for $course.\n";
+            echo "You've already enrolled for $course\n";
 
         }
     }
